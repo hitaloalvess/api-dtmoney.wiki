@@ -1,1 +1,0 @@
-<a href="https://www.globo.com/">Footer</a>
